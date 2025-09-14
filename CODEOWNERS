@@ -1,0 +1,2 @@
+# Protect reference snapshot from accidental edits.
+/nen-inference/third_party/yalm/ @Nen-Co/infra

@@ -1,0 +1,2 @@
+# Treat third_party/yalm as vendored reference (no local diffs ideally)
+third_party/yalm/* linguist-vendored
